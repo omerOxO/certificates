@@ -1,10 +1,10 @@
 <a id="top" name="top"></a>
 
-<img src="assets/cover.svg" width="100%" alt="Omer Ovias Haji · Certificate portfolio · 2024–2026 · Ten certificates across five categories">
+<img src="assets/cover.svg" width="100%" alt="Omer Ovias Haji · Certificate portfolio · 2024–2026 · Eleven certificates across five categories">
 
 <p align="center">
   <a href="#ctfs"><img src="assets/ctfs.svg" width="146" alt="CTFs (2)"></a>
-  <a href="#hackathons"><img src="assets/hackathons.svg" width="146" alt="Hackathons (2)"></a>
+  <a href="#hackathons"><img src="assets/hackathons.svg" width="146" alt="Hackathons (3)"></a>
   <a href="#competitions"><img src="assets/competitions.svg" width="146" alt="Competitions (2)"></a>
   <a href="#internships"><img src="assets/internships.svg" width="146" alt="Internships (1)"></a>
   <a href="#courses"><img src="assets/courses.svg" width="146" alt="Courses (3)"></a>
@@ -40,6 +40,16 @@
 ## Hackathons
 
 <table>
+  <tr>
+    <td width="25%" align="center">
+      <a href="certificates/hackathons/2026-enigma-genesis-round-2.png"><img src="certificates/hackathons/2026-enigma-genesis-round-2.png" width="220" alt="Enigma 5.0 Round 2 certificate"></a>
+    </td>
+    <td width="75%">
+      <strong>Enigma 5.0 · Genesis</strong> · <code>Round 2</code><br>
+      <sub>26 Sep 2026 &nbsp; · &nbsp; <a href="https://unstop.com/hackathons/enigma-50-genesis-beyond-the-future-sies-graduate-school-of-technology-navi-mumbai-maharashtra-1739658">CSI SIESGST and Rotary</a> · Nerul</sub><br><br>
+      I reached the on-campus round after the online idea submission. Teams had one day to build a working prototype in fintech, health tech or sustainability.
+    </td>
+  </tr>
   <tr>
     <td width="25%" align="center">
       <a href="certificates/hackathons/2026-internal-smart-india-hackathon.png"><img src="certificates/hackathons/2026-internal-smart-india-hackathon.png" width="220" alt="Internal Smart India Hackathon 2026 certificate"></a>
