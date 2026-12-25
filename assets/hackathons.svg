@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40">
+  <title>Hackathons (2)</title>
+  <rect x=".5" y=".5" width="159" height="39" rx="10" fill="#182941" stroke="#3f5470"/>
+  <path d="M7 6L1 12L7 18M17 6L23 12L17 18M14 3L10 21" transform="translate(11 11) scale(.75)" stroke="#b6a4ff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <text x="80" y="24.5" fill="#f4f7ff">Hackathons</text>
+    <circle cx="140" cy="20" r="10" fill="#b6a4ff"/>
+    <text x="140" y="24.5" font-weight="700" fill="#12203a">2</text>
+  </g>
+</svg>

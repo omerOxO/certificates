@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40">
+  <title>CTFs (2)</title>
+  <rect x=".5" y=".5" width="159" height="39" rx="10" fill="#182941" stroke="#3f5470"/>
+  <path d="M5 21V4C9 0 13 8 20 4V15C13 19 10 11 5 15" transform="translate(11 11) scale(.75)" stroke="#6be2cb" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <text x="80" y="24.5" fill="#f4f7ff">CTFs</text>
+    <circle cx="140" cy="20" r="10" fill="#6be2cb"/>
+    <text x="140" y="24.5" font-weight="700" fill="#12203a">2</text>
+  </g>
+</svg>
