@@ -1,18 +1,19 @@
 <a name="top"></a>
 
+<p align="center"><strong>🏅 &nbsp; Certificate Portfolio &nbsp; · &nbsp; 2024–2026</strong></p>
+
 <h1 align="center">Omer Ovias Haji</h1>
 
 <p align="center">
-  <strong>Digital certificate portfolio</strong><br>
-  <samp>2024 – 2026 &nbsp; / &nbsp; 11 certificates &nbsp; / &nbsp; 5 categories</samp>
+  <strong>11 certificates</strong> &nbsp; ✦ &nbsp; <strong>5 categories</strong>
 </p>
 
 <p align="center">
-  <a href="#ctfs">CTFs</a> <sup>2</sup> &nbsp; · &nbsp;
-  <a href="#hackathons">Hackathons</a> <sup>3</sup> &nbsp; · &nbsp;
-  <a href="#competitions">Competitions</a> <sup>2</sup> &nbsp; · &nbsp;
-  <a href="#internships">Internships</a> <sup>1</sup> &nbsp; · &nbsp;
-  <a href="#courses">Courses</a> <sup>3</sup>
+  <a href="#ctfs">🚩&nbsp;CTFs</a>&nbsp;<code>2</code> &ensp;
+  <a href="#hackathons">💻&nbsp;Hackathons</a>&nbsp;<code>3</code> &ensp;
+  <a href="#competitions">🏆&nbsp;Competitions</a>&nbsp;<code>2</code> &ensp;
+  <a href="#internships">💼&nbsp;Internships</a>&nbsp;<code>1</code> &ensp;
+  <a href="#courses">📚&nbsp;Courses</a>&nbsp;<code>3</code>
 </p>
 
 <p align="center"><sub>Select a category or tap a certificate to see it full size.</sub></p>
